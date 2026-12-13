@@ -14,7 +14,7 @@ Source: https://github.com/TekiDeki/CSS-Formatter-And-Minifier
 - Clear input / output
 - Dark / light theme toggle
 - Single HTML file - zero dependencies, no CDN
-- Works offline — everything runs in your browser
+- Works offline - everything runs in your browser
 
 ## Usage
 
